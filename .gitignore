@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Simulation outputs
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Local data
+data/*
+!data/.gitkeep
