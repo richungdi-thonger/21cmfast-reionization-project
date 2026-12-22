@@ -64,9 +64,10 @@ cosmological redshift.
 
 ## Author
 
-Richungdi Thonger
-M.Sc. Astronomy
+**Richungdi Thonger** <br>
+M.Sc. Astronomy <br>
 Indian Institute of Technology Indore
+
 
 ## Project Status
 
