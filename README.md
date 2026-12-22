@@ -33,15 +33,34 @@ during Cosmic Dawn and the Epoch of Reionization (EoR).
 - notes/ — Theoretical notes
 - references/ — Literature and references
 
-## Progress
+### Progress
 
 - [x] Installation of 21cmFAST
-- [ ] Redshift-frequency relationship
+- [x] Redshift-frequency relationship
+- [x] Observed wavelength evolution
+- [x] Numerical consistency check
+- [x] Visualization of frequency and wavelength
 - [ ] Spin temperature
 - [ ] Differential brightness temperature
 - [ ] Initial 21cmFAST simulation
 - [ ] Global 21-cm signal
 - [ ] Reionization history
+
+## Results
+
+### 1. Redshift Dependence of the 21-cm Line
+
+![Redshift dependence of the 21-cm line](figures/redshift_frequency_wavelength.png)
+
+The observed frequency decreases inversely with
+(1+z), while the observed wavelength increases
+linearly with redshift.
+
+These relationships are analytically derived from
+cosmological redshift.
+
+[View computational notebook](notebooks/01_redshift_frequency.ipynb)
+
 
 ## Author
 
