@@ -33,18 +33,25 @@ during Cosmic Dawn and the Epoch of Reionization (EoR).
 - notes/ — Theoretical notes
 - references/ — Literature and references
 
-### Progress
+
+## Progress
 
 - [x] Installation of 21cmFAST
 - [x] Redshift-frequency relationship
 - [x] Observed wavelength evolution
 - [x] Numerical consistency check
 - [x] Visualization of frequency and wavelength
-- [ ] Spin temperature
+- [x] CMB temperature evolution
+- [x] Gas kinetic temperature evolution
+- [x] Thermal decoupling
+- [x] Spin temperature modelling
+- [x] Collisional and Lyman-alpha coupling
+- [x] Absorption and emission regimes
 - [ ] Differential brightness temperature
 - [ ] Initial 21cmFAST simulation
 - [ ] Global 21-cm signal
 - [ ] Reionization history
+
 
 ## Results
 
@@ -60,6 +67,31 @@ These relationships are analytically derived from
 cosmological redshift.
 
 [View computational notebook](notebooks/01_redshift_frequency.ipynb)
+
+
+### 2. Thermal History of Neutral Hydrogen
+
+![Thermal History](figures/thermal_history.png)
+
+An analytical investigation of the thermal evolution
+of the CMB and neutral hydrogen, including the effect
+of varying the thermal decoupling redshift.
+
+Following thermal decoupling, the gas cools more
+rapidly than the CMB due to adiabatic expansion.
+
+### 3. Spin Temperature and 21-cm Contrast
+
+![Spin Temperature](figures/spin_temperature.png)
+
+The influence of Lyman-alpha coupling on spin
+temperature and the 21-cm contrast factor is
+investigated at a fixed redshift of z = 20.
+
+The calculations demonstrate the transition between
+weak and strong coupling for different gas temperatures.
+
+[View computational notebook](notebooks/02_spin_temperature.ipynb)
 
 
 ## Author
